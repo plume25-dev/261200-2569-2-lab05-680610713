@@ -1,4 +1,4 @@
-/** ถุงมือ: พลังโจมตี +10 */
+
 public class PowerGauntlet extends BaseAccessory implements AttackAccessory {
     public PowerGauntlet() {
         super("Power Gauntlet");

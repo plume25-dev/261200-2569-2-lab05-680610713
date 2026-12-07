@@ -1,4 +1,4 @@
-/** ส่วนที่ accessory ทุกชิ้นใช้ร่วมกัน (ชื่อ และ toString) */
+
 public abstract class BaseAccessory implements Accessory {
     private final String name;
 
